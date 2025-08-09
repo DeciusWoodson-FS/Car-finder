@@ -6,33 +6,34 @@
     <title>New ES6/SCSS Project</title>
   </head>
   <body>
-    <div class="container">
+    <main class="app-container">
       <h1>Find Your Dream Vehicle</h1>
       <p>
         Have you been dreaming about getting a new vehicle? Well, you're in
         luck.
       </p>
-      <div class="selectors">
-        <div class="selector">
-          <label for="year">Year</label>
-          <select id="year" disabled>
-            <option value="">Vehicle Year</option>
+
+      <div class="finder-panel">
+        <div class="form-group">
+          <label for="year-select">Year</label>
+          <select id="year-select">
+            <option value="" disabled selected>Vehicle Year</option>
           </select>
         </div>
-        <div class="selector">
-          <label for="make">Make</label>
-          <select id="make" disabled>
-            <option value="">Vehicle Make</option>
+        <div class="form-group">
+          <label for="make-select">Make</label>
+          <select id="make-select" disabled>
+            <option value="" disabled selected>Vehicle Make</option>
           </select>
         </div>
-        <div class="selector">
-          <label for="model">Model</label>
-          <select id="model" disabled>
-            <option value="">Vehicle Model</option>
+        <div class="form-group">
+          <label for="model-select">Model</label>
+          <select id="model-select" disabled>
+            <option value="" disabled selected>Vehicle Model</option>
           </select>
         </div>
       </div>
-    </div>
+    </main>
 
     <script src="bundle.js"></script>
   </body>

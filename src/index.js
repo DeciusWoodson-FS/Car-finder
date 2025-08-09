@@ -1,2 +1,2 @@
 // Imports your SCSS stylesheet
-import './styles/index.scss';
+import "./styles/index.scss";
